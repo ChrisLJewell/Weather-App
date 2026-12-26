@@ -7,6 +7,7 @@ A responsive weather application built with JavaScript and the OpenWeather API.
 
 
 ## Live Demo
+Notice: The live application is currently unavailable for weather data retrieval. The project originally used OpenWeatherMap API access provided through its Student Program. That access period has ended, and live weather functionality may no longer work. Screenshots below document the application during its working state.
 
 [![Live Demo Button](https://img.shields.io/badge/Live_Demo-Weather_App_🌤️-blue?style=for-the-badge)](https://chrisljewell.github.io/Weather-App/)
 ---
